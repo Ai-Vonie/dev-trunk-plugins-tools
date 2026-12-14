@@ -129,3 +129,6 @@ combine-as-imports = true
 
 [lint.pydocstyle]
 convention = "google"
+
+[lint.per-file-ignores]
+"tests/**/*.py" = ["S101"]
